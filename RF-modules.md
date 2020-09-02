@@ -1,0 +1,4 @@
+The following RF-modules are available:
+* [PTR8000+](https://www.ebay.com/sch/i.html?_nkw=ptr8000%2B): based upon the nRF905 chip. Works, but range is very limited for 868MHz/915MHz operation. The module needs to be within 1-2 meters of the receiver when operating on 868MHz or 915MHz. This is due to the RF-filter on the module. The PCB design allows an 868/915MHz RF-filter but I haven't found any modules with that type of filter. You can check if a PTR8000+ module has an 868/915MHz filter by checking if C13 is soldered on the board. If C13 is fitted, then the module is compatible for 868/915MHz. If C13 is not fitted, then the module is compatible for 434MHz.
+* PTR8500+: based upon the nrf9E5 chip. Untested.
+* RFM22B-868-S2: Untested, probably not suitable because of incompatible preamble settings.
